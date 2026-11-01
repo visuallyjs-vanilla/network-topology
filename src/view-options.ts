@@ -16,6 +16,7 @@ const viewOptions: ViewSpec<BrowserElement> = {
     edges: {
         [DEFAULT]: {
             label: "{{label}}",
+            deleteButton: "hover",
             outlineWidth: 10,
             anchor: AnchorLocations.Continuous,
             events: { "tap": (p: any) => p.model.setSelection(p.obj) }

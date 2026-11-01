@@ -14,7 +14,7 @@ const renderOptions: VanillaSurfaceOptions = {
     useSvgContainer: true,
     grid: { size: GRID_SIZE },
     shapes: { sets: [NETWORK_GROUP_SHAPES, NETWORK_SHAPES], showLabels: false },
-    edges: { propertyMappings: edgeMappings(), editable: true, deleteButton: "hover" },
+    edges: { propertyMappings: edgeMappings(), editable: true },
     plugins: [
         DiagramToolsPlugin.type,
         { type: BackgroundPlugin.type, options: { type: GeneratedGridBackground.type } },
